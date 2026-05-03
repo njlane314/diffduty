@@ -1,6 +1,6 @@
-name: PatchProof DiffDuty
+name: Eidetic Research DiffDuty
 description: "Enforce configurable PR obligations from diffs and metadata."
-author: njlane314
+author: Eidetic Research
 branding:
   icon: shield
   color: blue
