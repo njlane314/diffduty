@@ -1,4 +1,4 @@
-# DiffDuty
+# Mandate
 
 Turn unwritten merge rules into enforceable GitHub checks.
 
@@ -22,7 +22,7 @@ pnpm diffduty scan --base origin/main --head HEAD --format json
 Use `actions/checkout` with full history so git comparisons are available.
 
 ```yaml
-name: DiffDuty
+name: Mandate
 
 on:
   pull_request:
@@ -45,7 +45,7 @@ jobs:
           node-version: 20
           cache: pnpm
       - run: pnpm install --frozen-lockfile
-      - uses: Eidetic-Research/diffduty@v1
+      - uses: Eidetic-Research/mandate@v1
         with:
           mode: warn
           comment: true

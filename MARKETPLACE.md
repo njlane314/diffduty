@@ -1,6 +1,6 @@
 # GitHub Marketplace Publishing Notes
 
-Release title: Eidetic Research DiffDuty v0.1.3
+Release title: Eidetic Research Mandate v0.1.3
 
 Primary category: Code quality
 Secondary category: Utilities
@@ -10,7 +10,7 @@ Enforce configurable PR obligations from diffs and metadata.
 
 Release notes:
 
-Eidetic Research DiffDuty is a local-first GitHub Action and CLI from Eidetic Research. It produces JSON, Markdown, GitHub Step Summary output, and optional stable PR comments. It supports warn/fail modes, explicit base/head refs, and repository-local configuration.
+Eidetic Research Mandate is a local-first GitHub Action and CLI from Eidetic Research. It produces JSON, Markdown, GitHub Step Summary output, and optional stable PR comments. It supports warn/fail modes, explicit base/head refs, and repository-local configuration.
 
 This release prepares the action for GitHub Marketplace publication under the Eidetic Research brand:
 
@@ -25,4 +25,4 @@ Suggested listing summary:
 Enforce configurable PR obligations from diffs and metadata.
 
 Suggested listing body:
-Use DiffDuty when pull requests need evidence before merge. The action runs locally on the checked-out repository, avoids telemetry and LLM calls, and only uses the GitHub API for optional PR comments. Configure it under .github/diffduty.yml and choose warn mode for advisory checks or fail mode for blocking checks.
+Use Mandate when pull requests need evidence before merge. The action runs locally on the checked-out repository, avoids telemetry and LLM calls, and only uses the GitHub API for optional PR comments. Configure it under .github/diffduty.yml and choose warn mode for advisory checks or fail mode for blocking checks.
