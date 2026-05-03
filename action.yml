@@ -1,6 +1,9 @@
-name: DiffDuty
-description: "A general PR obligation engine for changed files, labels, and checklist requirements."
+name: PatchProof DiffDuty
+description: "Enforce configurable PR obligations from diffs and metadata."
 author: njlane314
+branding:
+  icon: shield
+  color: blue
 inputs:
   base:
     description: "Base git ref. Defaults to the pull request base SHA/ref."

@@ -1,6 +1,6 @@
 {
   "name": "diffduty",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "A general PR obligation engine for changed files, labels, and checklist requirements.",
   "type": "module",
   "license": "BUSL-1.1",

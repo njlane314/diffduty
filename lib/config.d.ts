@@ -1,5 +1,5 @@
 export declare const TOOL_NAME = "diffduty";
-export declare const VERSION = "0.1.1";
+export declare const VERSION = "0.1.2";
 export declare const DEFAULT_CONFIG_PATH = ".github/diffduty.yml";
 export interface Requirement {
     files?: string[];
